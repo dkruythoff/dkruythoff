@@ -2,17 +2,19 @@
 
 Senior frontend engineer with 26 years of building for the web, mostly as an
 independent contractor. I specialise in Vue 3, TypeScript and design systems,
-and I'm at home in the APIs behind them.
+I've shipped React in production too, and I'm at home in the APIs behind them.
 
 ## How I work
 
 - **Lean codebases:** few dependencies, and business logic kept out of the
-  framework, so the UI layer can change without a rewrite.
+  framework, so the UI layer can change without a rewrite. I'm always the one
+  asking why it couldn't be done with less.
 - **Design systems:** I bridge design and code, turning components and states
   into a shared, predictable system.
 - **Pragmatic TypeScript:** types that help a team, not slow it down.
-- **AI as a tool, not an author:** plans come first, and I review and commit
-  every change by hand.
+- **AI for the legwork:** agents take on tests, refactors and migrations; the
+  plans and the judgement stay mine, and I review and commit every change by
+  hand.
 
 ## Stack
 
