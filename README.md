@@ -36,5 +36,6 @@ Based near Valencia, Spain, and available for remote work across the EU, as a
 contractor or an employee. If your team is scaling a design system or
 modernizing a codebase, let's talk.
 
+- **Website:** [dariuskruythoff.com](https://dariuskruythoff.com)
 - **LinkedIn:** [linkedin.com/in/dkruythoff](https://www.linkedin.com/in/dkruythoff)
 - **Malt:** [malt.com/profile/dariuskruythoff](https://www.malt.com/profile/dariuskruythoff)
